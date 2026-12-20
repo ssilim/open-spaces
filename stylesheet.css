@@ -1,0 +1,9 @@
+.open-spaces-dialog .modal-dialog-content-box {
+    spacing: 16px;
+    min-width: 380px;
+}
+
+.open-spaces-error {
+    color: #ed333b;
+    font-size: 0.9em;
+}

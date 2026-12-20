@@ -1,0 +1,15 @@
+{
+  "uuid": "open-spaces@ssilim.github.io",
+  "name": "Open Spaces",
+  "description": "Give each monitor its own workspaces. Save monitor layouts as profiles and restore window positions when a display reconnects.",
+  "shell-version": [
+    "51"
+  ],
+  "url": "https://github.com/ssilim/open-spaces",
+  "settings-schema": "org.gnome.shell.extensions.open-spaces",
+  "session-modes": [
+    "user",
+    "unlock-dialog"
+  ],
+  "version-name": "31"
+}

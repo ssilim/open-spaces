@@ -1,0 +1,44 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.open-spaces" path="/org/gnome/shell/extensions/open-spaces/">
+    <key name="profiles" type="s">
+      <default>'[]'</default>
+      <summary>Saved display and window profiles as JSON</summary>
+    </key>
+    <!-- Deprecated keybindings are retained only to clear settings on upgrade. -->
+    <key name="cycle-profiles" type="as"><default>[]</default><summary>Deprecated profile shortcut</summary></key>
+    <key name="restore-windows" type="as"><default>[]</default><summary>Deprecated restore shortcut</summary></key>
+    <key name="profile-1" type="as"><default>[]</default><summary>Deprecated profile shortcut</summary></key>
+    <key name="profile-2" type="as"><default>[]</default><summary>Deprecated profile shortcut</summary></key>
+    <key name="profile-3" type="as"><default>[]</default><summary>Deprecated profile shortcut</summary></key>
+    <key name="profile-4" type="as"><default>[]</default><summary>Deprecated profile shortcut</summary></key>
+    <key name="workspace-wraparound" type="b">
+      <default>false</default>
+      <summary>Cycle relative workspace navigation in independent mode</summary>
+      <description>Off by default: stop at the first and last local workspace, as in GNOME. Enable to wrap relative keyboard and wheel navigation on the addressed monitor. Applies live to new input in both dynamic and fixed-count modes; already accepted queued targets retain their identity. Native gestures keep bounded snap points. Absolute workspace targets and backing-workspace rotation are unchanged.</description>
+    </key>
+    <key name="independent-dynamic" type="b">
+      <default>true</default>
+      <summary>Dynamic workspaces on each monitor</summary>
+      <description>Keep occupied workspaces plus one trailing empty workspace on each monitor. Retain the selected empty workspace until it is left. Restart the extension after changing this policy. Disable this key to use the legacy independent-count policy; saved profiles are not rewritten.</description>
+    </key>
+    <key name="workspace-thumbnail-scale" type="s">
+      <choices>
+        <choice value="100%"/>
+        <choice value="150%"/>
+        <choice value="200%"/>
+        <choice value="300%"/>
+      </choices>
+      <default>'200%'</default>
+      <summary>Maximum workspace thumbnail size</summary>
+      <description>Percentage of the native GNOME thumbnail limit on each monitor. Thumbnails can shrink to fit the available space.</description>
+    </key>
+    <!-- Read only until a scale is selected. Keep the previous value for downgrades. -->
+    <key name="workspace-thumbnail-size" type="i">
+      <default>0</default>
+      <summary>Legacy thumbnail multiplier from versions before 31</summary>
+    </key>
+    <key name="independent-count" type="i"><range min="2" max="36"/><default>4</default><summary>Legacy fixed workspace count when independent-dynamic is false; toggle mode off/on after changing</summary></key>
+    <key name="monitor-workspace-next" type="as"><default>[]</default><summary>Deprecated workspace shortcut</summary></key>
+    <key name="monitor-workspace-previous" type="as"><default>[]</default><summary>Deprecated workspace shortcut</summary></key>
+  </schema>
+</schemalist>
